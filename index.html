@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Тьютор - Изучение программирования</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Python Тьютор</h1>
+            <p class="subtitle">Интерактивный помощник по изучению Python</p>
+        </header>
+
+        <section class="task-section">
+            <h2>Задача <span id="task-number">1</span></h2>
+            <div class="task-description" id="task-description">
+                Загрузка задачи...
+            </div>
+            <div class="task-nav">
+                <button id="prev-task" class="btn btn-secondary">&larr; Предыдущая</button>
+                <button id="next-task" class="btn btn-secondary">Следующая &rarr;</button>
+            </div>
+        </section>
+
+        <section class="code-section">
+            <label for="user-code">Ваш код:</label>
+            <textarea id="user-code" placeholder="Введите ваш Python код здесь..."></textarea>
+        </section>
+
+        <section class="action-section">
+            <button id="check-btn" class="btn btn-primary">Проверить код</button>
+            <button id="clear-btn" class="btn btn-secondary">Очистить</button>
+        </section>
+
+        <section class="result-section" id="result-section">
+            <h3>Результат проверки</h3>
+            <div id="result-output">
+                <p class="placeholder">Нажмите "Проверить код" для анализа</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="tasks.js"></script>
+    <script src="ai-checker.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
